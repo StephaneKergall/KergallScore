@@ -73,7 +73,7 @@ SoloPart = \new Staff \with {
   \midi {\tempo 4=70 }
 }
 
-\markup \couplets-markup #3 #3 {
+\markup \couplets-markup #3 #2 {
   \column {
     "J’irai la voir un jour,"
     "J’irai près de son trône,"
