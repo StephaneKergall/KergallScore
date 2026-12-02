@@ -1,5 +1,6 @@
 \version "2.26.0"
 \include "settings.ily"
+
 global = {
   \key g \major
   \time 3/4
