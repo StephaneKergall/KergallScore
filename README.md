@@ -36,3 +36,18 @@ Nous produisons des partitions à partir de sources variées et indépendantes. 
 
 
 [[english]](.doc/README_en.md)
+
+> [!NOTE]
+> Information utile à connaître, même en parcourant rapidement le texte.
+
+> [!TIP]
+> Conseil pratique pour aller plus vite ou faire mieux.
+
+> [!IMPORTANT]
+> Information clé indispensable pour réussir l'action en cours.
+
+> [!WARNING]
+> Attention requise immédiatement pour éviter un problème.
+
+> [!CAUTION]
+> Risque de conséquences graves ou irréversibles (perte de données, erreur critique).
