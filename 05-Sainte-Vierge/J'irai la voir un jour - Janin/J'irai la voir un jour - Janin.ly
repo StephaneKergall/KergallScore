@@ -13,8 +13,8 @@ global = {
 
 soloVoice = \fixed c' {
   \global
-  \markChanson "Couplets"
-  c8
+  \markCouplets
+  c8 |
   a4 g8 a4 bes8 |
   g4. ~ 4 c8 |
   g4 f8 g4 a8 |
@@ -23,7 +23,7 @@ soloVoice = \fixed c' {
   g4. 4 c8 |
   g4 f8 g4 a8 |
   f4. ~ 4 \bar "||" \break
-  \markChanson "Refrain"
+  \markRefrain
   a8 |
   4 c'8 4 f'8 |
   4. ~ 4 a8 |

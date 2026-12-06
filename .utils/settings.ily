@@ -76,6 +76,8 @@ markChanson =
   a4
 }
 %}
+markCouplets = \markChanson "Couplets"
+markRefrain = \markChanson "Refrain"
 
 strophemode =
 #(define-music-function (num italic debut paroles) (integer? boolean? (integer? 0) ly:music?)
